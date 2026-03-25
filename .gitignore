@@ -1,0 +1,20 @@
+# Python / Virtual Environment
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# DVC
+.dvc/config.local
+.dvc/tmp/
+.dvc/cache/
+/data/raw.csv
+/data/train.csv
+/data/test.csv
+/models/model.pkl
+/metrics/metrics.json
+
+# Optional: exclude Mac system files
+.DS_Store
